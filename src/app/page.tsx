@@ -74,7 +74,7 @@ export default async function Home() {
             <aside className="space-y-4">
               <div className="overflow-hidden rounded-2xl border border-white/20 bg-black/30">
                 <Image
-                  src="/profile.jpg"
+                  src="/profile-v2.jpg"
                   alt="Portrait of Abhijeet KC"
                   width={700}
                   height={1200}
