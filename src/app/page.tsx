@@ -78,7 +78,7 @@ export default async function Home() {
                   alt="Portrait of Abhijeet KC"
                   width={700}
                   height={1200}
-                  className="h-[360px] w-full object-cover object-top"
+                  className="h-[430px] w-full object-cover object-center md:h-[500px]"
                   priority
                 />
               </div>
